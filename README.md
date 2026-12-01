@@ -19,7 +19,7 @@ The physics is written from scratch; rendering and the window are handled by [ma
 You need a recent Rust toolchain (edition 2024). Then:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/AntoGrgic49/cloth_simulation.git
 cd cloth_simulation
 cargo run --release
 ```
